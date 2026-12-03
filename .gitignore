@@ -46,3 +46,11 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Plataformas no utilizadas
+ios/
+linux/
+macos/
+windows/
+web/
+
